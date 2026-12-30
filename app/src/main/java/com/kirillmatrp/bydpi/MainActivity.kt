@@ -163,7 +163,7 @@ class MainActivity : Activity() {
     private fun updateRow(index: Int, result: CheckResult) {
         if (index in 0 until results.childCount) {
             val card = results.getChildAt(index) as? LinearLayout ?: return
-            val detail = card.getChildAt(1) as? TextView
+            val detail = card.getChildAt(2) as? TextView
             detail?.text = result.message
             detail?.setTextColor(if (result.ok) green else red)
         }
